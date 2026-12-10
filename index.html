@@ -465,120 +465,137 @@
     </div>
   </section>
 
-  <!-- Projects -->
-  <section id="projects" class="py-24">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-16 reveal">
-        <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured <span class="gradient-text">Projects</span></h2>
-        <div class="w-20 h-1 bg-gradient-to-r from-accent to-accent2 mx-auto rounded-full"></div>
-        <p class="text-gray-500 mt-4">Apps I build on my own time.</p>
+  
+
+<!-- Projects -->
+<section id="projects" class="py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Featured <span class="gradient-text">Projects</span>
+      </h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-accent to-accent2 mx-auto rounded-full"></div>
+      <p class="text-gray-500 mt-4">Projects I've built through learning and innovation.</p>
+    </div>
+
+    <!-- AgroPredict -->
+    <article class="bg-card featured-card rounded-2xl p-6 card-hover reveal mb-6">
+      <div class="flex items-center justify-between gap-3 mb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
+            <i class="fas fa-seedling text-accent"></i>
+          </div>
+          <h3 class="text-lg font-bold">AgroPredict</h3>
+        </div>
+        <span class="text-xs font-semibold text-accent bg-accent/10 px-2 py-1 rounded-full">Featured · AI/ML</span>
       </div>
 
-      <article class="bg-card featured-card rounded-2xl p-6 card-hover reveal mb-6">
+      <div class="grid md:grid-cols-2 gap-6 items-center">
+        <div class="project-preview flex items-center justify-center" style="margin-bottom:0">
+          <i class="fas fa-seedling text-6xl text-green-400"></i>
+        </div>
+
+        <div>
+          <p class="text-gray-400 text-sm mb-4 leading-relaxed">
+            AgroPredict is an AI-powered crop yield prediction and optimization
+            platform designed to support smarter agricultural decisions.
+            It provides an interactive dashboard with crop-related insights
+            and plant disease detection capabilities.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Python</span>
+            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Artificial Intelligence</span>
+            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Machine Learning</span>
+            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Web Development</span>
+          </div>
+
+          <a href="https://github.com/SUP-18/Agro" target="_blank" rel="noopener"
+            class="text-accent hover:text-accent2 text-sm font-medium inline-flex items-center gap-1">
+            View on GitHub <i class="fas fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <!-- Smart Waste Reporter -->
+      <article class="bg-card featured-card rounded-2xl p-6 card-hover reveal">
         <div class="flex items-center justify-between gap-3 mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
-              <i class="fas fa-users-gear text-accent"></i>
+              <i class="fas fa-recycle text-accent"></i>
             </div>
-            <h3 class="text-lg font-bold">AI Light Studio</h3>
+            <h3 class="text-lg font-bold">Smart Waste Reporter</h3>
           </div>
-          <span class="text-xs font-semibold text-accent bg-accent/10 px-2 py-1 rounded-full">New · macOS</span>
+          <span class="text-xs font-semibold text-accent bg-accent/10 px-2 py-1 rounded-full">Web App</span>
         </div>
-        <div class="grid md:grid-cols-2 gap-6 items-center">
-          <div class="project-preview" style="margin-bottom:0">
-            <img
-              src="https://ailightstudio.abdofoda.workers.dev/img/office-overview.webp"
-              alt="AI Light Studio: the 3D office with AI employees at their desks"
-              loading="lazy"
-            />
-          </div>
-          <div>
-            <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-              A team of AI employees that works on your repository, in a 3D office you can watch. Each employee is a Claude Code agent with its own role: they pick tickets from a shared board, hold meetings, review each other's work and open draft pull requests.
-            </p>
-            <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-              Native SwiftUI Mac app with the office rendered in RealityKit, a Swift engine running agents and their tools, on-device voices through CoreML, and speech recognition to talk to the team.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">SwiftUI</span>
-              <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">RealityKit</span>
-              <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Swift Concurrency</span>
-              <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">CoreML</span>
-              <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">AI Agents</span>
-              <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">TypeScript</span>
-            </div>
-            <a href="https://ailightstudio.abdofoda.workers.dev" target="_blank" rel="noopener" class="text-accent hover:text-accent2 text-sm font-medium inline-flex items-center gap-1">
-              Visit the website <i class="fas fa-arrow-right text-xs"></i>
-            </a>
-          </div>
+
+        <div class="project-preview flex items-center justify-center">
+          <i class="fas fa-recycle text-6xl text-green-400"></i>
         </div>
+
+        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
+          A smart waste-management reporting platform that allows citizens
+          to report issues such as overflowing bins, illegal dumping and
+          street waste. Includes an admin dashboard to manage reports,
+          assign tasks and track their status from pending to resolved.
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Next.js</span>
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">JavaScript</span>
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">SQLite</span>
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">API Routes</span>
+        </div>
+
+        <a href="https://smart-waste-ai-sup.vercel.app/" target="_blank" rel="noopener"
+          class="text-accent hover:text-accent2 text-sm font-medium inline-flex items-center gap-1">
+          View on GitHub <i class="fas fa-arrow-right text-xs"></i>
+        </a>
       </article>
 
-      <div class="grid md:grid-cols-2 gap-6">
-
-        <article class="bg-card featured-card rounded-2xl p-6 card-hover reveal">
-          <div class="flex items-center justify-between gap-3 mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
-                <i class="fas fa-cloud-sun text-accent"></i>
-              </div>
-              <h3 class="text-lg font-bold">WeatherForecast</h3>
+      <!-- QuizSpace -->
+      <article class="bg-card featured-card rounded-2xl p-6 card-hover reveal">
+        <div class="flex items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
+              <i class="fas fa-laptop-code text-accent"></i>
             </div>
-            <span class="text-xs font-semibold text-accent bg-accent/10 px-2 py-1 rounded-full">Featured</span>
+            <h3 class="text-lg font-bold">QuizSpace</h3>
           </div>
-          <div class="project-preview">
-            <img
-              src="https://raw.githubusercontent.com/AbdoFoda/WeatherForecast/main/Docs/Screenshots/iphone-weather.png"
-              alt="WeatherForecast on iPhone"
-              loading="lazy"
-            />
-          </div>
-          <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-            UIKit weather app for iPhone and iPad. Custom hourly graph, saved cities, offline cache. No third-party dependencies.
-          </p>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">UIKit</span>
-            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">MVVM</span>
-            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Swift Concurrency</span>
-            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">MapKit</span>
-          </div>
-          <a href="https://github.com/AbdoFoda/WeatherForecast" target="_blank" rel="noopener" class="text-accent hover:text-accent2 text-sm font-medium inline-flex items-center gap-1">
-            View on GitHub <i class="fas fa-arrow-right text-xs"></i>
-          </a>
-        </article>
+          <span class="text-xs font-semibold text-accent bg-accent/10 px-2 py-1 rounded-full">Featured</span>
+        </div>
 
-        <article class="bg-card featured-card rounded-2xl p-6 card-hover reveal">
-          <div class="flex items-center justify-between gap-3 mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
-                <i class="fas fa-film text-accent"></i>
-              </div>
-              <h3 class="text-lg font-bold">CineScroll</h3>
-            </div>
-            <span class="text-xs font-semibold text-accent bg-accent/10 px-2 py-1 rounded-full">Featured</span>
-          </div>
-          <div class="project-preview">
-            <img
-              src="https://github.com/user-attachments/assets/d972d860-020e-4ceb-ab14-4271e6f095f1"
-              alt="CineScroll Now Playing screen"
-              loading="lazy"
-            />
-          </div>
-          <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-            SwiftUI app for browsing cinema listings via TMDB. Offline-first, Swift Concurrency, no app dependencies beyond the OS.
-          </p>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">SwiftUI</span>
-            <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Swift Concurrency</span>
-          </div>
-          <a href="https://github.com/AbdoFoda/CineScroll" target="_blank" rel="noopener" class="text-accent hover:text-accent2 text-sm font-medium inline-flex items-center gap-1">
-            View on GitHub <i class="fas fa-arrow-right text-xs"></i>
-          </a>
-        </article>
+        <div class="project-preview flex items-center justify-center">
+          <i class="fas fa-laptop-code text-6xl text-blue-400"></i>
+        </div>
 
-      </div>
+        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
+          An online programming quiz and examination platform where users
+          can take timed exams across different programming categories
+          and difficulty levels. Features performance analytics, detailed
+          answer reviews, progress tracking, study goals and achievements.
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">HTML5</span>
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">CSS3</span>
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">JavaScript</span>
+          <span class="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded">Local Storage</span>
+        </div>
+
+        <a href="https://quizspace-theta.vercel.app/" target="_blank" rel="noopener"
+          class="text-accent hover:text-accent2 text-sm font-medium inline-flex items-center gap-1">
+          View on GitHub <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </article>
+
     </div>
-  </section>
+  </div>
+</section>
+
 
   
 <!-- Skills -->
